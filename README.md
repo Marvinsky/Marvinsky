@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Marvin 👋
 
-<!--
-**Marvinsky/Marvinsky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer (full-stack) at Encora (Coforge) · Associate Professor of Computer Science at UTEC · Lima, Peru (remote)
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Backend:** TypeScript/Node.js, Java (Spring Boot, Spring Security, Micronaut), Python
+- **Frontend:** Vue 2/3, React, Konva
+- **Cloud & DevOps:** GCP (GKE, Cloud Run, Pub/Sub, Cloud Functions), Terraform, AWS
+- **Data:** PostgreSQL, MySQL, NoSQL
+- **Architecture:** Clean / Hexagonal Architecture, MVC, event-driven systems, webhooks, observability (Dynatrace), on-call
+
+## Highlights
+
+- Google Cloud and Spring certified
+- Previously at Globant, working on BCP's Yape app
+- M.Sc. (Brazil) in optimization and metaheuristics · [publication](https://eprints.hud.ac.uk/id/eprint/32139/)
+- Teaching C++, OOP and Python to Computer Science and Data Science students
+
+## Currently building
+
+- [whatsapp-ai-agent-adk-chatwoot-rag](https://github.com/Marvinsky/whatsapp-ai-agent-adk-chatwoot-rag): a WhatsApp AI assistant with Google ADK (Gemini), Chatwoot and Evolution API
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/marvin-abisrror/) · marvin.abisrror@gmail.com
